@@ -28,10 +28,16 @@ format:
   margin-right: 0.2em;
 }
 
-/* Icons for In Progress and In Press */
+/* Icons for In Progress and In Press and In Review */
 .inprogress-icon {
   font-size: 0.9em;
   color: #0077b6;
+  margin-right: 0.2em;
+}
+
+.inreview-icon {
+  font-size: 0.9em;
+  color: #7b2cbf;
   margin-right: 0.2em;
 }
 
@@ -52,23 +58,22 @@ format:
 
 ## Peer-Reviewed Articles
 
-### In Progress
+### In progress
+<li>[🕒]{.inprogress-icon}<strong>Kitchel, Z. J.</strong>, et al. <em>Who participated in novel opportunities that arose due to recent rockfish rebuilding in the northwest Pacific and was it worth it?</em></li>
 
-<ul>
+### In review
 
-<li>[🕒]{.inprogress-icon}Schaffzin, M.[♦]{.mentee-icon}, <strong>Kitchel, Z. J.</strong>, & Pondella II, D. J. <em>Factors Influencing Gorgonian Distribution and Density at Artificial and Natural Reef Ecosystems in Los Angeles.</em></li>
 
-<li>[🕒]{.inprogress-icon}<strong>Kitchel, Z. J.</strong>, et al. <em>Parallel diversification strategies in U.S. groundfish trawl fisheries despite distinct target species and regional contexts.</em></li>
+<li>[🔎]{.inreview-icon}Schaffzin, M.[♦]{.mentee-icon}, <strong>Kitchel, Z. J.</strong>, & Pondella II, D. J. <em>Partitioning the Reef: Habitat and Environmental Drivers of Co-occurring Gorgonian Octocorals in the Southern California Bight.</em> In first review at Coral Reefs.</li>
 
-</ul>
+<li>[🔎]{.inreview-icon}<strong>Kitchel, Z. J.</strong>, Liu, O. R., Kaplan, I. C., Samhouri, J. F., and Selden, R. L. <em>Convergent reliance on shellfish but regionally distinct opportunities for flexibility in groundfish fisheries across opposite coasts of the United States.</em> In first review at Fish and Fisheries.</li>
+
 
 ### In Press
 
-<ul>
 
 <li>[📄]{.inpress-icon}Nothing currently in press!</li>
 
-</ul>
 
 ### Published
 
@@ -78,7 +83,7 @@ format:
 
 <li><strong>Kitchel, Z. J.</strong>, Maureaud, A. A., Fredston, A., Shackell, N., Mérigot, B., Thorson, J. T., Pécuchet, L., et al. (2025). <em>Marine communities do not follow the paradigm of increasing similarity through time.</em> <em>PLOS Climate</em>, 4(7), e0000659. <a href="https://doi.org/10.1371/journal.pclm.0000659" target="_blank">Link</a></li>
 
-<li>Free, C. M., <strong>Kitchel, Z. J.</strong>, Seeley, M., & Shields, A. (2025). <em>Quota allocation policies in U.S. federal fisheries management and implications for climate resilience.</em> <em>Fish and Fisheries</em>. <a href="https://doi.org/10.1111/faf.70000" target="_blank">Link</a></li>
+<li>Free, C. M., <strong>Kitchel, Z. J.</strong>, Seeley, M., & Shields, A. (2025). <em>Quota allocation policies in U.S. federal fisheries management and implications for climate resilience.</em> <em>Fish and Fisheries</em>, 26:790–808. <a href="https://doi.org/10.1111/faf.70000" target="_blank">Link</a></li>
 
 <li>Maureaud, A. A., <strong>Kitchel, Z.</strong>, Fredston, A., Guralnick, R., Palacios Abrantes, J., Deng Palomares, M. L., Pinsky, M. L., Shackell, N., Thorson, J. T., & Mérigot, B. (2025). <em>FISHGLOB: a collaborative infrastructure for marine science and management.</em> <em>Conservation Science and Practice</em>, 7(6). <a href="https://doi.org/10.1111/csp2.70035" target="_blank">Link</a></li>
 
@@ -109,7 +114,6 @@ format:
 <li><strong>Kitchel, Z. J.</strong>, Bandara, R. M. W. J., Bos, J. T., Clark, R. D., Forrest, D. L., & Pinsky, M. L. (2019). <em>Ocean Recovery: A Sustainable Future for Global Fisheries?</em> In: Ray Hilborn & Ulrike Hilborn (Eds.), Oxford University Press, Oxford, UK. <a href="https://global.oup.com/academic/product/ocean-recovery-9780198839767" target="_blank">Link</a></li>
 
 <li><strong>Kitchel, Z. J.</strong> (2019). <em>Equity and Interdisciplinarity in International Ocean Governance</em> In: The Nippon Foundation: Nereus Program Blog. <a href="https://nereusprogram.org/works/equity-and-interdisciplinarity-in-international-ocean-governance/">Link</a></li>
-
 
 </ul>
 ::::
