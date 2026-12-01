@@ -58,11 +58,11 @@ format:
 :::
 
 ::: {style="text-align: center;"}
-### Postdoctoral Researcher
+### Marine Resource Scientist
 
 #### Quantitative Ecology & Community Resilience
 :::
 
 ------------------------------------------------------------------------
 
-I am a global change ecologist currently applying quantitative tools to better understand the impacts of climate change on marine ecosystems and human communities. I am currently a postdoctoral researcher working with the Northwest Fisheries Science Center (Seattle, WA) and based in Santa Barbara, California at the Channel Islands National Marine Sanctuary office.
+I am a marine ecologist currently applying quantitative tools to better understand the impacts of management actions on vital coastal fisheries. I am currently a marine resource scientist with the Maine Department of Marine Resources on the Monitoring and Assessment team. I am currently researching the impacts of an offshore spatial closure on lobster biology in the Gulf of Maine (LMA 1 Restricted Area). 

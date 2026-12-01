@@ -24,8 +24,11 @@ format:
 
 </style>
 ```
+
 ::: image-row
 ![](images/barnacle_wide.jpg){alt="barnacles"}
 :::
 
 zoe dot j dot kitchel at gmail
+
+zoe dot kitchel at maine dot gov
